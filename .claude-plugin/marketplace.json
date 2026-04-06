@@ -1,0 +1,18 @@
+{
+  "name": "itsmelouis-skills",
+  "owner": {
+    "name": "itsmelouis",
+    "url": "https://github.com/itsmelouis"
+  },
+  "plugins": [
+    {
+      "name": "nuxt-init",
+      "source": "./",
+      "description": "Scaffold a fresh Nuxt project with Louis's opinionated stack (Nuxt UI, NuxtHub, pnpm, ESLint).",
+      "keywords": ["nuxt", "scaffold", "init", "setup"],
+      "skills": [
+        "./skills/nuxt-init"
+      ]
+    }
+  ]
+}
